@@ -18,3 +18,5 @@ Available as open-source, <a href="https://app.testlemon.com" TARGET="_blank">cl
 - <a href="https://docs.testlemon.com">Documentation</a>
 - <a href="https://app.testlemon.com">Cloud platform</a>
 </p>
+
+[![Docker Pulls](https://img.shields.io/docker/pulls/itbusina/testlemon)](https://hub.docker.com/r/itbusina/testlemon)
